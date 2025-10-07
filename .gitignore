@@ -1,0 +1,58 @@
+# Node dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files
+.env
+.env.*.local
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# IDE & editor folders
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Optional caches
+.cache/
+.npm/
+.eslintcache
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+vite-cache/
+storybook-static/
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+jest-html-reporters-*
+
+# OS-specific
+Thumbs.db

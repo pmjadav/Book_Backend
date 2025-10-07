@@ -1,0 +1,34 @@
+### Create a Book
+
+### Create a new book
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Node.js in Action",
+  "author": "Mike Cantelon",
+  "genres": ["Programming", "Node.js"],
+  "year": 2017,
+  "price": 39.99,
+  "stock": 15,
+  "ratings": [5, 4, 5, 5, 4]
+}
+
+### Get all Books
+GET http://localhost:3000/books
+
+
+### Get a book by Id
+GET http://localhost:3000/books/68755d745c36694526e100e4
+
+### Update a book
+PUT http://localhost:3000/books/68755d745c3669452
+Content-Type: application/json
+
+{
+  "price": 44,
+  "stock": 5
+}
+
+### Delete a Book
+DELETE http://localhost:3000/books/68b1679f4e99381
